@@ -1,13 +1,23 @@
-## Principales Características
+# Procesador Core i7
+# 
+![](https://i.blogs.es/22f60f/intel10thap/450_1000.jpg)
 
-![Procesador Core i7-10700k](https://newsroom.intel.la/wp-content/uploads/sites/15/2019/10/core.png)# 
+## Principales Características: 💯 
 
-***
+### Salida al mercado: 30 de abril de 2020.
 
-### Salida al mercado: 30 de abril de 2020
+### Precio: 323 $.
 
-### Precio: 323 $
+### Ambiente: Gaming como Diseño Gráfico.
 
-### Ambiente: Gaming como Diseño Gráfico
+### Arquitectura: x86 de 64bits.
 
+### Frecuencia de base:3,6 GHz que acelera automáticamente hasta los 4,9 GHz.
 
+### TDP: 65W
+
+## Planteamiento: 👍 
+
+1. ¿Vale la pena?
+2. ¿Dónde Conseguirlo?
+3. Resultados
