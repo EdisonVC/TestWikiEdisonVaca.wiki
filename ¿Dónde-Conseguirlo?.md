@@ -1,6 +1,6 @@
 # ¿Dónde conseguilo?
 
-## Existen varias plataformas digitales donde puedes conseguirlo como por ejemplo
+## Existen varias plataformas digitales donde puedes conseguirlo como por ejemplo:
 
 ### [Colmood](https://www.coolmod.com/intel-core-i7-9700k-490-ghz-socket-1151-boxed-procesador-precio)
 
