@@ -18,6 +18,6 @@
 
 ## Planteamiento: 👍 
 
-### 1.[¿Vale la pena?](¿Vale la pena?)
+### 1. [¿Vale la pena?](¿Vale la pena?)
 ### 2. ¿Dónde Conseguirlo?
 ### 3. Resultados
