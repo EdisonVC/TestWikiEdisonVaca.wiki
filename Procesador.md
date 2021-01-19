@@ -19,5 +19,5 @@
 ## Planteamiento: 👍 
 
 ### 1. [¿Vale la pena?](https://github.com/EdisonVC/TestWikiEdisonVaca/wiki/%C2%BFVale-la-pena%3F)
-### 2. ¿Dónde Conseguirlo?
-### 3. Resultados
+### 2. [¿Dónde Conseguirlo?](https://github.com/EdisonVC/TestWikiEdisonVaca/wiki/%C2%BFD%C3%B3nde-Conseguirlo%3F)
+### 3. [Resultados](https://github.com/EdisonVC/TestWikiEdisonVaca/wiki/Resultados)
